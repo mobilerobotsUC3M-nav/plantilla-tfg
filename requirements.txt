@@ -1,0 +1,5 @@
+# Librerías de Python que necesita tu proyecto (las que instalas con pip), una por línea.
+# Ejemplo:
+# numpy
+# opencv-python
+# ultralytics
